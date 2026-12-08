@@ -54,6 +54,7 @@ jobs:
           DEBIAN_FRONTEND=noninteractive sudo apt-get install -y ccache gettext libncurses5-dev xsltproc zstd
           sudo apt-get update
           sudo apt-get install -y coreutils
+sudo apt-get install -y --allow-remove-essential coreutils-from-gnu coreutils-from-uutils-
           install --version
       - name: Create Directories
         run: |
